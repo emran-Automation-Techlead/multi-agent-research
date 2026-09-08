@@ -283,16 +283,9 @@ Open **http://localhost:7861**
 
 ---
 
-## 🤖 ARIA — Internal Knowledge & Ticketing Assistant
+## 🤖 See also: ARIA
 
-This repo also includes **ARIA**, an MCP-connected chatbot for internal IT operations teams — Service Desk, Command Center, Network, Linux, Database, and Windows Engineering. It answers from each team's Confluence space, drafts and publishes a new article when nothing exists, and turns a chat conversation into a clean, well-formed Jira Service Desk ticket via a "Log as Ticket" action. All Jira/Confluence/Okta calls go through a PHI-safe redaction wrapper, and every capability is also exposed as an MCP tool.
-
-```bash
-cd aria
-python main.py   # http://localhost:7862
-```
-
-See [`aria/README.md`](aria/README.md) for the full architecture, flow diagrams, and how to point it at a real Jira/Confluence/Okta tenant.
+**[ARIA](https://github.com/emran-Automation-Techlead/aria-service-desk-assistant)** is a companion project in this same portfolio — an MCP-connected chatbot for internal IT operations teams (Service Desk, Command Center, Network, Linux, Database, Windows Engineering) that answers from Confluence, drafts and publishes a new article when nothing exists, and turns a chat conversation into a clean Jira Service Desk ticket via a "Log as Ticket" action.
 
 ---
 
